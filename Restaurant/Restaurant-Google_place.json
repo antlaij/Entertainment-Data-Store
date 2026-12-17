@@ -1,125 +1,114 @@
 {
   "places": [
     {
-      "name": "places/ChIJdech8ykrK4gRH_w4qS_Ly0I",
+      "name": "places/ChIJH6oxDOgrK4gRkRlCHPtDSJM",
       "types": [
-        "korean_restaurant",
+        "sushi_restaurant",
+        "fine_dining_restaurant",
+        "japanese_restaurant",
         "restaurant",
         "food",
         "point_of_interest",
         "establishment"
       ],
-      "internationalPhoneNumber": "+1 905-237-8518",
-      "formattedAddress": "9425 Leslie St #3, Richmond Hill, ON L4B 3N7, Canada",
+      "internationalPhoneNumber": "+1 905-747-0688",
+      "formattedAddress": "505 Hwy 7 Unit 76, Markham, ON L3T 7T1, Canada",
       "location": {
-        "latitude": 43.866379699999996,
-        "longitude": -79.386063
+        "latitude": 43.8420427,
+        "longitude": -79.3871681
       },
-      "websiteUri": "https://hanmijeong.website/",
+      "rating": 4.8,
+      "websiteUri": "https://www.ibushi.ca/",
       "regularOpeningHours": {
         "openNow": false,
         "periods": [
           {
             "open": {
-              "day": 0,
-              "hour": 11,
-              "minute": 30
-            },
-            "close": {
-              "day": 0,
-              "hour": 22,
-              "minute": 0
-            }
-          },
-          {
-            "open": {
-              "day": 1,
-              "hour": 11,
-              "minute": 30
-            },
-            "close": {
-              "day": 1,
-              "hour": 22,
-              "minute": 0
-            }
-          },
-          {
-            "open": {
               "day": 2,
-              "hour": 11,
+              "hour": 17,
               "minute": 30
             },
             "close": {
               "day": 2,
               "hour": 22,
-              "minute": 0
+              "minute": 30
             }
           },
           {
             "open": {
               "day": 3,
-              "hour": 11,
+              "hour": 17,
               "minute": 30
             },
             "close": {
               "day": 3,
               "hour": 22,
-              "minute": 0
+              "minute": 30
             }
           },
           {
             "open": {
               "day": 4,
-              "hour": 11,
+              "hour": 17,
               "minute": 30
             },
             "close": {
               "day": 4,
               "hour": 22,
-              "minute": 0
+              "minute": 30
             }
           },
           {
             "open": {
               "day": 5,
-              "hour": 11,
+              "hour": 17,
               "minute": 30
             },
             "close": {
               "day": 5,
               "hour": 22,
-              "minute": 0
+              "minute": 30
             }
           },
           {
             "open": {
               "day": 6,
-              "hour": 11,
+              "hour": 17,
               "minute": 30
             },
             "close": {
               "day": 6,
               "hour": 22,
-              "minute": 0
+              "minute": 30
             }
           }
         ],
         "weekdayDescriptions": [
-          "Monday: 11:30 AM – 10:00 PM",
-          "Tuesday: 11:30 AM – 10:00 PM",
-          "Wednesday: 11:30 AM – 10:00 PM",
-          "Thursday: 11:30 AM – 10:00 PM",
-          "Friday: 11:30 AM – 10:00 PM",
-          "Saturday: 11:30 AM – 10:00 PM",
-          "Sunday: 11:30 AM – 10:00 PM"
+          "Monday: Closed",
+          "Tuesday: 5:30 – 10:30 PM",
+          "Wednesday: 5:30 – 10:30 PM",
+          "Thursday: 5:30 – 10:30 PM",
+          "Friday: 5:30 – 10:30 PM",
+          "Saturday: 5:30 – 10:30 PM",
+          "Sunday: Closed"
         ],
-        "nextOpenTime": "2026-10-04T15:30:00Z"
+        "nextOpenTime": "2026-12-11T22:30:00Z"
       },
       "businessStatus": "OPERATIONAL",
-      "userRatingCount": 697,
+      "userRatingCount": 152,
       "displayName": {
-        "text": "Han Mi Jeong",
+        "text": "Ibushi",
         "languageCode": "en"
+      },
+      "postalAddress": {
+        "regionCode": "CA",
+        "languageCode": "en-US",
+        "postalCode": "L3T 7T1",
+        "administrativeArea": "Ontario",
+        "locality": "Markham",
+        "addressLines": [
+          "505 Hwy 7 Unit 76"
+        ]
       }
     }
   ]
