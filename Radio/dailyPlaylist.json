@@ -1,0 +1,147 @@
+[
+  {
+    "name": "2024.12.21_Radio_ep743.mp3",
+    "artist": "",
+    "url": "http://127.0.0.1:1234/tempMedia/2024.12.21_Radio_ep743.mp3",
+    "state": {
+      "playing": true,
+      "readableCurrentTime": "00:45:16",
+      "readableDuration": "00:47:44",
+      "readableTimeLeft": "00:02:28",
+      "duration": 2864.992653,
+      "currentTime": 2716.901056,
+      "canplay": true,
+      "error": false
+    }
+  },
+  {
+    "name": "2026.12.12_RandGad_ep845.mp3",
+    "artist": "",
+    "url": "http://127.0.0.1:1234/tempMedia/2026.12.12_RandGad_ep845.mp3"
+  },
+  {
+    "name": "Mike - 202612141600.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612141600.mp3"
+  },
+  {
+    "name": "Mike - 202612141630.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612141630.mp3"
+  },
+  {
+    "name": "Mike - 202612141700.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612141700.mp3"
+  },
+  {
+    "name": "Mike - 202612141730.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612141730.mp3"
+  },
+  {
+    "name": "Mike - 202612151600.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612151600.mp3"
+  },
+  {
+    "name": "Mike - 202612151630.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612151630.mp3"
+  },
+  {
+    "name": "Mike - 202612151700.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612151700.mp3"
+  },
+  {
+    "name": "Mike - 202612151730.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612151730.mp3"
+  },
+  {
+    "name": "Mike - 202612161600.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612161600.mp3"
+  },
+  {
+    "name": "Mike - 202612161630.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612161630.mp3"
+  },
+  {
+    "name": "Mike - 202612161700.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612161700.mp3"
+  },
+  {
+    "name": "Mike - 202612161730.mp3",
+    "artist": "Mike",
+    "url": "http://127.0.0.1:1234/tempMedia/Mike - 202612161730.mp3"
+  },
+  {
+    "name": "John-20261214.mp3",
+    "artist": "John",
+    "url": "http://127.0.0.1:1234/tempMedia/John-20261214.mp3"
+  },
+  {
+    "name": "John-20261215.mp3",
+    "artist": "John",
+    "url": "http://127.0.0.1:1234/tempMedia/John-20261215.mp3"
+  },
+  {
+    "name": "John-20261216.mp3",
+    "artist": "John",
+    "url": "http://127.0.0.1:1234/tempMedia/John-20261216.mp3"
+  },
+  {
+    "name": "happy - 202405291020.mp3",
+    "artist": "Tom",
+    "url": "http://127.0.0.1:1234/tempMedia/happy - 202405291020.mp3",
+    "state": {
+      "playing": false,
+      "readableCurrentTime": "00:42:56",
+      "readableDuration": "01:26:00",
+      "readableTimeLeft": "00:43:03",
+      "duration": 5160.064,
+      "currentTime": 2576.726954,
+      "canplay": true,
+      "error": false
+    }
+  },
+  {
+    "name": "Peter-202612142200.mp3",
+    "artist": "Peter",
+    "url": "http://127.0.0.1:1234/tempMedia/Peter-202612142200.mp3"
+  },
+  {
+    "name": "Peter-202612152200.mp3",
+    "artist": "Peter",
+    "url": "http://127.0.0.1:1234/tempMedia/Peter-202612152200.mp3"
+  },
+  {
+    "name": "Peter-202612162200.mp3",
+    "artist": "Peter",
+    "url": "http://127.0.0.1:1234/tempMedia/Peter-202612162200.mp3"
+  },
+  {
+    "name": "Paul-202612132100.mp3",
+    "artist": "Paul",
+    "url": "http://127.0.0.1:1234/tempMedia/Paul-202612132100.mp3"
+  },
+  {
+    "name": "MP34173973145.mp3",
+    "artist": "",
+    "url": "http://127.0.0.1:1234/tempMedia/MP34173973145.mp3"
+  },
+  {
+    "name": "MP37426545367.mp3",
+    "artist": "",
+    "url": "http://127.0.0.1:1234/tempMedia/MP37426545367.mp3"
+  },
+  {
+    "name": "MP39102961772.mp3",
+    "artist": "",
+    "url": "http://127.0.0.1:1234/tempMedia/MP39102961772.mp3"
+  }
+]
