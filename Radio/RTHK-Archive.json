@@ -220990,6 +220990,56 @@
       ],
       "channel": "radio2",
       "pogram": "ladiesnight"
+    },
+    {
+      "id": "1146518",
+      "title": "晨光第一線",
+      "message": [],
+      "mediaCutOffTime": [],
+      "date": "18/12/2026",
+      "photos": {
+        "photo": []
+      },
+      "part": [
+        "足本 Full (HKT 06:04 - 10:00)",
+        "第一部份 Part 1 (HKT 06:04 - 07:00)",
+        "第二部份 Part 2 (HKT 07:04 - 08:00)",
+        "第三部份 Part 3 (HKT 08:04 - 09:00)",
+        "第四部份 Part 4 (HKT 09:04 - 10:00)",
+        "晨光警聲"
+      ],
+      "channel": "radio2",
+      "pogram": "morningsuite"
+    },
+    {
+      "id": "1146506",
+      "title": "是日快樂：是日標題黨 / 大戲電波：《復仇者聯盟5：末日降臨》",
+      "message": [],
+      "mediaCutOffTime": [],
+      "date": "18/12/2026",
+      "photos": {
+        "photo": []
+      },
+      "part": [
+        "足本 Full (HKT 10:20 - 12:00)",
+        "第一部份 Part 1 (HKT 10:20 - 11:00)",
+        "第二部份 Part 2 (HKT 11:04 - 12:00)"
+      ],
+      "channel": "radio1",
+      "pogram": "itsahappyday"
+    },
+    {
+      "id": "1146508",
+      "title": "(主持：葉韻怡、陳家亮教授、廖杏茵) 重新「生活」· 腎臟移植 / 認識隱形心血管風險因子 - 脂蛋白(a)  / 季節性情緒失調",
+      "message": "網上直播完畢稍後提供節目重溫。\nArchive will be available after live webcast",
+      "mediaCutOffTime": [],
+      "date": "18/12/2026",
+      "photos": {
+        "photo": []
+      },
+      "part": [],
+      "channel": "radio1",
+      "pogram": "healthpedia"
     }
   ]
 }
