@@ -220830,7 +220830,7 @@
     },
     {
       "id": "1145852",
-      "title": "她．他．它",
+      "title": "嘉賓：胡定欣 EP 2",
       "message": [],
       "mediaCutOffTime": [],
       "date": "15/12/2026",
@@ -220921,7 +220921,7 @@
     },
     {
       "id": "1146057",
-      "title": "她．他．它",
+      "title": "嘉賓：伍富橋 EP 1，世界搖搖冠軍 陳俊熙Henson EP4",
       "message": [],
       "mediaCutOffTime": [],
       "date": "16/12/2026",
@@ -220976,7 +220976,7 @@
     },
     {
       "id": "1146261",
-      "title": "她．他．它",
+      "title": "嘉賓：伍富橋 EP 2，兒童免疫過敏及傳染病專科醫生 蔡宇程醫生 EP2",
       "message": [],
       "mediaCutOffTime": [],
       "date": "17/12/2026",
@@ -220984,7 +220984,7 @@
         "photo": []
       },
       "part": [
-        "足本 Full (HKT 22:04 - 24:00)",
+        "足本 Full (HKT 22:00 - 00:00)",
         "第一部份 Part 1 (HKT 22:04 - 23:00)",
         "第二部份 Part 2 (HKT 23:04 - 24:00)"
       ],
@@ -221001,7 +221001,7 @@
         "photo": []
       },
       "part": [
-        "足本 Full (HKT 06:04 - 10:00)",
+        "足本 Full (HKT 06:00 - 10:00)",
         "第一部份 Part 1 (HKT 06:04 - 07:00)",
         "第二部份 Part 2 (HKT 07:04 - 08:00)",
         "第三部份 Part 3 (HKT 08:04 - 09:00)",
@@ -221031,15 +221031,67 @@
     {
       "id": "1146508",
       "title": "(主持：葉韻怡、陳家亮教授、廖杏茵) 重新「生活」· 腎臟移植 / 認識隱形心血管風險因子 - 脂蛋白(a)  / 季節性情緒失調",
-      "message": "網上直播完畢稍後提供節目重溫。\nArchive will be available after live webcast",
+      "message": [],
+      "mediaCutOffTime": [],
+      "date": "18/12/2026",
+      "photos": {
+        "photo": [
+          {
+            "@attributes": {
+              "index": "0"
+            },
+            "id": "333470",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/thumbnails/mfile_6794_1146508_1.jpg",
+            "caption": "張志遠醫生、何燕婷",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/originals/mfile_6794_1146508_1_l.jpg"
+          },
+          {
+            "@attributes": {
+              "index": "1"
+            },
+            "id": "333471",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/thumbnails/mfile_6794_1146508_2.jpg",
+            "caption": "伍諾行醫生",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/originals/mfile_6794_1146508_2_l.jpg"
+          },
+          {
+            "@attributes": {
+              "index": "2"
+            },
+            "id": "333472",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/thumbnails/mfile_6794_1146508_3.jpg",
+            "caption": "黃文豐醫生",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/originals/mfile_6794_1146508_3_l.jpg"
+          }
+        ]
+      },
+      "part": [
+        "足本 Full (HKT 13:05 - 15:00)",
+        "第一部份 Part 1 (HKT 13:05 - 14:00)",
+        "第二部份 Part 2 (HKT 14:04 - 15:00)",
+        "重新「生活」· 腎臟移植",
+        "認識隱形心血管風險因子 - 脂蛋白(a)",
+        "季節性情緒失調"
+      ],
+      "channel": "radio1",
+      "pogram": "healthpedia"
+    },
+    {
+      "id": "1146527",
+      "title": "她．他．它",
+      "message": [],
       "mediaCutOffTime": [],
       "date": "18/12/2026",
       "photos": {
         "photo": []
       },
-      "part": [],
-      "channel": "radio1",
-      "pogram": "healthpedia"
+      "part": [
+        "足本 Full (HKT 22:00 - 00:00)",
+        "第一部份 Part 1 (HKT 22:04 - 23:00)",
+        "第二部份 Part 2 (HKT 23:04 - 24:00)"
+      ],
+      "channel": "radio2",
+      "pogram": "ladiesnight"
     }
   ]
 }
