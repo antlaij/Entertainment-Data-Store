@@ -221518,7 +221518,7 @@
         "第二部份 Part 2 (HKT 07:04 - 08:00)",
         "第三部份 Part 3 (HKT 08:04 - 09:00)",
         "第四部份 Part 4 (HKT 09:04 - 10:00)",
-        "Part 1"
+        "晨光警聲"
       ],
       "channel": "radio2",
       "pogram": "morningsuite"
@@ -221560,15 +221560,57 @@
     {
       "id": "1148114",
       "title": "(主持：方健儀、虞逸峯) 中醫治面部皮膚慢性發炎 / 兒童貧血",
-      "message": "網上直播完畢稍後提供節目重溫。\nArchive will be available after live webcast",
+      "message": [],
+      "mediaCutOffTime": [],
+      "date": "25/12/2026",
+      "photos": {
+        "photo": [
+          {
+            "@attributes": {
+              "index": "0"
+            },
+            "id": "333976",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/thumbnails/mfile_6794_1148114_1.jpg",
+            "caption": "倪詠梅",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/originals/mfile_6794_1148114_1_l.jpg"
+          },
+          {
+            "@attributes": {
+              "index": "1"
+            },
+            "id": "333977",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/thumbnails/mfile_6794_1148114_2.jpg",
+            "caption": "夏修賢醫生",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/healthpedia/originals/mfile_6794_1148114_2_l.jpg"
+          }
+        ]
+      },
+      "part": [
+        "足本 Full (HKT 13:05 - 15:00)",
+        "第一部份 Part 1 (HKT 13:05 - 14:00)",
+        "第二部份 Part 2 (HKT 14:04 - 15:00)",
+        "中醫治面部皮膚慢性發炎",
+        "兒童貧血"
+      ],
+      "channel": "radio1",
+      "pogram": "healthpedia"
+    },
+    {
+      "id": "1148133",
+      "title": "她．他．它",
+      "message": [],
       "mediaCutOffTime": [],
       "date": "25/12/2026",
       "photos": {
         "photo": []
       },
-      "part": [],
-      "channel": "radio1",
-      "pogram": "healthpedia"
+      "part": [
+        "足本 Full (HKT 22:04 - 24:00)",
+        "第一部份 Part 1 (HKT 22:04 - 23:00)",
+        "第二部份 Part 2 (HKT 23:04 - 24:00)"
+      ],
+      "channel": "radio2",
+      "pogram": "ladiesnight"
     }
   ]
 }
