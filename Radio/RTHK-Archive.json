@@ -221533,7 +221533,7 @@
         "photo": []
       },
       "part": [
-        "足本 Full (HKT 10:04 - 12:00)",
+        "足本 Full (HKT 10:00 - 12:00)",
         "第一部份 Part 1 (HKT 10:04 - 11:00)",
         "第二部份 Part 2 (HKT 11:04 - 12:00)"
       ],
@@ -221560,7 +221560,7 @@
     {
       "id": "1148114",
       "title": "(主持：方健儀、虞逸峯) 中醫治面部皮膚慢性發炎 / 兒童貧血",
-      "message": [],
+      "message": "網上直播完畢稍後提供節目重溫。\nArchive will be available after live webcast",
       "mediaCutOffTime": [],
       "date": "25/12/2026",
       "photos": {
@@ -221586,9 +221586,6 @@
         ]
       },
       "part": [
-        "足本 Full (HKT 13:05 - 15:00)",
-        "第一部份 Part 1 (HKT 13:05 - 14:00)",
-        "第二部份 Part 2 (HKT 14:04 - 15:00)",
         "中醫治面部皮膚慢性發炎",
         "兒童貧血"
       ],
@@ -221611,6 +221608,46 @@
       ],
       "channel": "radio2",
       "pogram": "ladiesnight"
+    },
+    {
+      "id": "1148375",
+      "title": "Sun 生活",
+      "message": "網上直播完畢稍後提供節目重溫。\nArchive will be available after live webcast",
+      "mediaCutOffTime": [],
+      "date": "27/12/2026",
+      "photos": {
+        "photo": []
+      },
+      "part": [],
+      "channel": "radio2",
+      "pogram": "sunny_day"
+    },
+    {
+      "id": "1147769",
+      "title": "校慶130周年郁德芬院長,黃君保校長,帶領師生:社服主任凃淑怡,老師嚴俊杰,草地滾球銀牌得主鄧子朗以及音樂小才女李沛凝細訴心光情",
+      "message": [],
+      "mediaCutOffTime": [],
+      "date": "27/12/2026",
+      "photos": {
+        "photo": [
+          {
+            "@attributes": {
+              "index": "0"
+            },
+            "id": "333837",
+            "thumbnail": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/hkfootpath/thumbnails/mfile_1144_1147769_1.jpg",
+            "caption": "(左起)嚴俊杰、黃君保校長、鄧子朗、涂淑儀、李沛凝、郁德芬院長",
+            "url": "https://webstatic.rthk.hk/oldassets/images/rthk/radio1/hkfootpath/originals/mfile_1144_1147769_1_l.jpg"
+          }
+        ]
+      },
+      "part": [
+        "足本 Full (HKT 08:10 - 10:00)",
+        "第一部份 Part 1 (HKT 08:10 - 09:00)",
+        "第二部份 Part 2 (HKT 09:04 - 10:00)"
+      ],
+      "channel": "radio1",
+      "pogram": "hkfootpath"
     }
   ]
 }
